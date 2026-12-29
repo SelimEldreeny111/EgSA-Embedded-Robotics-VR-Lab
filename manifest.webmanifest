@@ -1,0 +1,23 @@
+{
+  "name": "EgSA Embedded Robotics & Space Virtual Lab",
+  "short_name": "EgSA Robotics",
+  "description": "Offline 4-pillar Robotics & Space Engineering VR Lab: STM32 IDE, ROS 2 Jazzy SLAM, Proteus SPICE, Altium 2D/3D PCB, SolidWorks/Tinkercad 3D CAD, and Walkable 3D Space Base.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101b33",
+  "theme_color": "#101b33",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Walk 3D Space Base (VR)", "short_name": "Space Base VR", "url": "./#worlds/base" },
+    { "name": "Panda+ STM32 & Firmware IDE", "short_name": "STM32 IDE", "url": "./#panda" },
+    { "name": "ROS 2 Jazzy & LiDAR SLAM", "short_name": "ROS 2 HIL", "url": "./#ros2" },
+    { "name": "3D CAD Studio", "short_name": "3D CAD", "url": "./#cad" },
+    { "name": "PCB 2D/3D Studio", "short_name": "PCB Studio", "url": "./#pcb" }
+  ]
+}
